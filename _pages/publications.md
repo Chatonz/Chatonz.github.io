@@ -7,11 +7,23 @@ author_profile: true
 
 # Publications
 
-<p class="pub-note">* equal contribution &nbsp;&nbsp; † corresponding author &nbsp;&nbsp; <u>underlined</u> students mentored by me</p>
+<p class="pub-note">* equal contribution &nbsp;&nbsp; † corresponding author &nbsp;&nbsp; ‡ project leader &nbsp;&nbsp; § core contributor<br><u>underlined</u> students mentored by me</p>
 
 ## Preprints
 
 <div class="pub-simple-list">
+
+<p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>Guessing or Looking? Visual Evidence Tracing and Anchoring for Whole-Slide Pathology VLMs</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2611.39487" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
+<u>Zhuo Chen</u>, <strong>Wenshuo Chen‡</strong>, Shaofeng Liang, Lei Wang, <u>Le Yang</u>, <u>Zirui Wang</u>, Kaishen Yuan, Songning Lai, Jin-Hao Sheng, Lujundong Li, Yutao Yue†.</p>
+
+<p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2611.39480" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
+<strong>Wenshuo Chen</strong>, <u>Zhuo Chen</u>§, Honglin Chu, Shaofeng Liang, Lei Wang, Shang Gao, Jianfei Song, Shiming Li, Xiucheng Wang, <u>Le Yang</u>, Bowen Tian, Jiemin Wu, Songning Lai, Yutao Yue†.</p>
+
+<p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>GeoMerge-OPD: Balanced Skill Integration in Vision-Language-Action Models</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2611.30632" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
+<u>Le Yang</u>*, <u>Haoyang Lyu</u>*, <u>Honglei Jin</u>*, <strong>Wenshuo Chen*‡</strong>, Jiawei Liang, Wenqiang Wang, Yutao Yue†, Xiaochun Cao†.</p>
+
+<p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>Trajectory-Calibrated Merging of Embodied Policies</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2611.25575" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
+<strong>Wenshuo Chen*</strong>, <u>Honglei Jin</u>*‡, <u>Le Yang</u>*, Jianfei Song, Shaofeng Liang, Lei Wang, Junze Zhu, Kailong Wang, Zhengxi Jin, <u>Haozhe Jia</u>, Honglin Chu, Songning Lai, Xiucheng Wang, Yutao Yue†.</p>
 
 <p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>MemoGen: Can Past Experience Improve Future Text-to-Image Generation?</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2606.03243" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
 <strong>Wenshuo Chen*</strong>, Kuimou Yu*, Bowen Tian*, Jianfei Song*, Shaofeng Liang, <u>Haozhe Jia</u>, Kan Cheng, <u>Haosen Li</u>, Kaishen Yuan, Lei Wang, Jiemin Wu, Songning Lai, Yutao Yue.</p>
