@@ -45,6 +45,22 @@ Yang Yang, Zining Zhong, Jindong Li, Jiemin Wu, Kaishen Yuan, <strong>Wenshuo Ch
 
 </div>
 
+## 2027
+
+### Conference Papers
+
+<div class="pub-simple-list">
+
+<p><span class="pub-tag">AAAI</span> <strong>MVGG: Metric-Grounded Feed-Forward 3D Gaussian Splatting for Surround-View Driving Scene Reconstruction</strong><br>
+Shang Gao, Haicheng Liao, Runwei Guan, …, <strong>Wenshuo Chen</strong>, et al.<br>
+AAAI Conference on Artificial Intelligence (AAAI 2027).</p>
+
+<p><span class="pub-tag">AAAI</span> <strong>Many Queries, One Joint: Compatible and Traceable Partial-Specification Diffusion</strong><br>
+Youcheng Fan, <u>Haozhe Jia</u>, <strong>Wenshuo Chen†</strong>.<br>
+AAAI Conference on Artificial Intelligence (AAAI 2027).</p>
+
+</div>
+
 ## 2026
 
 ### Conference Papers
