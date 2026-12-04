@@ -29,13 +29,13 @@ author_profile: true
 <strong>Wenshuo Chen*</strong>, Kuimou Yu*, Bowen Tian*, Jianfei Song*, Shaofeng Liang, <u>Haozhe Jia</u>, Kan Cheng, <u>Haosen Li</u>, Kaishen Yuan, Lei Wang, Jiemin Wu, Songning Lai, Yutao Yue.</p>
 
 <p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>Before the Body Moves: Learning Anticipatory Joint Intent for Language-Conditioned Humanoid Control</strong> <a class="pub-link pub-link--project" href="https://hxxxz0.github.io/DAJI_PAGE/" title="Project" aria-label="Project"><i class="fas fa-globe" aria-hidden="true"></i></a> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2605.14417" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a> <a class="pub-link pub-link--code" href="https://github.com/Hxxxz0/DAJI" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><br>
-<u>Haozhe Jia</u>, <u>Honglei Jin</u>, Yuan Zhang, Youcheng Fan*, Shaofeng Liang*, Lei Wang, Shuxu Jin, Kuimou Yu, Zinuo Zhang, Jianfei Song, <strong>Wenshuo Chen†</strong>, Yutao Yue†.</p>
+<u>Haozhe Jia</u>, <u>Honglei Jin</u>, Yuan Zhang, <u>Youcheng Fan</u>*, Shaofeng Liang*, Lei Wang, Shuxu Jin, Kuimou Yu, Zinuo Zhang, Jianfei Song, <strong>Wenshuo Chen†</strong>, Yutao Yue†.</p>
 
 <p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>TurboEvolve: Towards Fast and Robust LLM-Driven Program Evolution</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2604.18607" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
 Yang Yang, Zining Zhong, Jindong Li, Jiemin Wu, Kaishen Yuan, <strong>Wenshuo Chen</strong>, Menglin Yang, Yutao Yue.</p>
 
 <p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>An Edge-Cloud Framework for Language-Driven Whole-Body Control of Humanoid Robots</strong> <a class="pub-link pub-link--project" href="https://echo-phi-eight.vercel.app/" title="Project" aria-label="Project"><i class="fas fa-globe" aria-hidden="true"></i></a> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2603.16188" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a> <a class="pub-link pub-link--code" href="https://github.com/Hxxxz0/ECHO_CODE" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><br>
-<u>Haozhe Jia</u>, Jianfei Song, Yuan Zhang, <u>Honglei Jin</u>, Youcheng Fan, <strong>Wenshuo Chen</strong>, Wei Zhang, Yutao Yue.</p>
+<u>Haozhe Jia</u>, Jianfei Song, Yuan Zhang, <u>Honglei Jin</u>, <u>Youcheng Fan</u>, <strong>Wenshuo Chen</strong>, Wei Zhang, Yutao Yue.</p>
 
 <p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>POLARIS: Projection-Orthogonal Least Squares for Robust and Adaptive Inversion in Diffusion Models</strong> <a class="pub-link pub-link--project" href="https://polaris-code-official.github.io/" title="Project" aria-label="Project"><i class="fas fa-globe" aria-hidden="true"></i></a> <a class="pub-link pub-link--arxiv" href="https://www.arxiv.org/abs/2512.00369" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a> <a class="pub-link pub-link--code" href="https://github.com/Chatonz/POLARIS" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><br>
 <strong>Wenshuo Chen</strong>, <u>Haosen Li</u>, Shaofeng Liang, Lei Wang, <u>Haozhe Jia</u>, Kaishen Yuan, Jieming Wu, Bowen Tian, Yutao Yue.</p>
@@ -56,7 +56,7 @@ Shang Gao, Haicheng Liao, Runwei Guan, …, <strong>Wenshuo Chen</strong>, et al
 AAAI Conference on Artificial Intelligence (AAAI 2027).</p>
 
 <p><span class="pub-tag">AAAI</span> <strong>Many Queries, One Joint: Compatible and Traceable Partial-Specification Diffusion</strong><br>
-Youcheng Fan, <u>Haozhe Jia</u>, <strong>Wenshuo Chen†</strong>.<br>
+<u>Youcheng Fan</u>, <u>Haozhe Jia</u>, <strong>Wenshuo Chen†</strong>.<br>
 AAAI Conference on Artificial Intelligence (AAAI 2027).</p>
 
 </div>
@@ -67,11 +67,11 @@ AAAI Conference on Artificial Intelligence (AAAI 2027).</p>
 
 <div class="pub-simple-list">
 
-<p><span class="pub-tag pub-tag--neurips">NeurIPS</span> <strong>Diving-R1: Empowering Multimodal LLMs with Traceable Progressive Reasoning for Interpretable Diving Action Quality Assessment</strong><br>
+<p><span class="pub-tag pub-tag--neurips">NeurIPS</span> <strong>Diving-R1: Empowering Multimodal LLMs with Traceable Progressive Reasoning for Interpretable Diving Action Quality Assessment</strong> <a class="pub-link pub-link--paper" href="https://openreview.net/forum?id=lmZsJU7AWf" title="Paper" aria-label="Paper"><i class="fas fa-file-alt" aria-hidden="true"></i></a><br>
 Kaishen Yuan, Yuting Zhang, Bohao Xing, <strong>Wenshuo Chen</strong>, Yang Yang, Shaofeng Liang, Zitong YU, Yutao Yue.<br>
 The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026).</p>
 
-<p><span class="pub-tag pub-tag--neurips">NeurIPS</span> <strong>ClinStab: Stability-Oriented Learning for Medical Time Series via Dual-Stream Alignment</strong><br>
+<p><span class="pub-tag pub-tag--neurips">NeurIPS</span> <strong>ClinStab: Stability-Oriented Learning for Medical Time Series via Dual-Stream Alignment</strong> <a class="pub-link pub-link--paper" href="https://openreview.net/forum?id=pLj36IwQSC" title="Paper" aria-label="Paper"><i class="fas fa-file-alt" aria-hidden="true"></i></a><br>
 <strong>Wenshuo Chen</strong>, Haoxuan Xu, Yi Liu, Songning Lai, Ninghui Feng, Jiayu Yang, Haoang Li, Yutao Yue.<br>
 The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026).</p>
 
@@ -79,23 +79,23 @@ The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS
 <u>Zirui Wang</u>, Yusen Hou, Shaofeng Liang, Bowen Tian, Yanlin Zhang, <strong>Wenshuo Chen†</strong>, Yutao Yue†.<br>
 The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026). Selected as an <span class="pub-oral">Oral</span> paper.</p>
 
-<p><span class="pub-tag pub-tag--acmmm">ACM MM</span> <strong>Z<sup>2</sup>-Sampling: Zero-Cost Zigzag Trajectories for Semantic Alignment in Diffusion Models</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2604.23536" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
+<p><span class="pub-tag pub-tag--acmmm">ACM MM</span> <strong>Z<sup>2</sup>-Sampling: Zero-Cost Zigzag Trajectories for Semantic Alignment in Diffusion Models</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2604.23536" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a> <a class="pub-link pub-link--code" href="https://github.com/Haosen-Li/Manifold-Generation" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><br>
 <u>Haosen Li</u>*, <strong>Wenshuo Chen*</strong>, Shaofeng Liang, Lei Wang, Kaishen Yuan, Yutao Yue.<br>
 The 34th ACM International Conference on Multimedia (ACM MM 2026).</p>
 
-<p><span class="pub-tag pub-tag--acmmm">ACM MM</span> <strong>When Efficiency Becomes Fragility: Exploiting Dynamic Routing Vulnerabilities in Adaptive UAV Tracking</strong><br>
+<p><span class="pub-tag pub-tag--acmmm">ACM MM</span> <strong>When Efficiency Becomes Fragility: Exploiting Dynamic Routing Vulnerabilities in Adaptive UAV Tracking</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2608.03902" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
 Shaofeng Liang, Runwei Guan, <strong>Wenshuo Chen</strong>, Jiemin Wu, Bowen Tian, <u>Haozhe Jia</u>, Kaishen Yuan, Songning Lai, Daizong Liu, Yutao Yue.<br>
 The 34th ACM International Conference on Multimedia (ACM MM 2026).</p>
 
-<p><span class="pub-tag pub-tag--acmmm">ACM MM</span> <strong>PACE: High-Precision Goal-Conditioned Humanoid Motion via Decoupled Flow Matching</strong><br>
-Youcheng Fan, <u>Haozhe Jia</u>, Jianfei Song, <strong>Wenshuo Chen</strong>, Yuan Zhang, Shaofeng Liang, Yutao Yue, Wei Zhang.<br>
+<p><span class="pub-tag pub-tag--acmmm">ACM MM</span> <strong>PACE: High-Precision Goal-Conditioned Humanoid Motion via Decoupled Flow Matching</strong> <a class="pub-link pub-link--paper" href="https://dl.acm.org/doi/10.1145/3767308.3835162" title="Paper" aria-label="Paper"><i class="fas fa-file-alt" aria-hidden="true"></i></a><br>
+<u>Youcheng Fan</u>, <u>Haozhe Jia</u>, Jianfei Song, <strong>Wenshuo Chen</strong>, Yuan Zhang, Shaofeng Liang, Yutao Yue, Wei Zhang.<br>
 The 34th ACM International Conference on Multimedia (ACM MM 2026).</p>
 
 <p><span class="pub-tag pub-tag--eccv">ECCV</span> <strong>Dynamic-V2C: Editable and Continual Vision-to-Concept Bottleneck Models via Influence Functions</strong> <a class="pub-link pub-link--project" href="https://xll0328.github.io/dynamic-v2c/" title="Project" aria-label="Project"><i class="fas fa-globe" aria-hidden="true"></i></a><br>
 Songning Lai, Shaofeng Liang, Jiayu Yang, Ninghui Feng, Yuxuan Fan, <strong>Wenshuo Chen†</strong>.<br>
 The 19th European Conference on Computer Vision (ECCV 2026).</p>
 
-<p><span class="pub-tag pub-tag--eccv">ECCV</span> <strong>SFM: Taming State Space Models for Text-to-Motion via Spatial-Frequency Modeling</strong><br>
+<p><span class="pub-tag pub-tag--eccv">ECCV</span> <strong>SFM: Taming State Space Models for Text-to-Motion via Spatial-Frequency Modeling</strong> <a class="pub-link pub-link--paper" href="https://link.springer.com/chapter/10.1007/978-3-032-37432-5_2" title="Paper" aria-label="Paper"><i class="fas fa-file-alt" aria-hidden="true"></i></a><br>
 Shang Gao*, Haicheng Liao*, <strong>Wenshuo Chen*</strong>, Yumu Xie, Jiaxun Zhang, Bin Rao, Chengyue Wang, Yanchen Guan, Zhiyong Cui, Shiqi Ou, Yutao Yue, Zhenning Li.<br>
 The 19th European Conference on Computer Vision (ECCV 2026).</p>
 
@@ -103,11 +103,11 @@ The 19th European Conference on Computer Vision (ECCV 2026).</p>
 <strong>Wenshuo Chen*</strong>, <u>Haozhe Jia</u>*, Songning Lai, Lei Wang, <u>Pengyu Yin</u>, Shaofeng Liang, Yuqi Lin, Hongru Xiao, Lijie Hu, Yutao Yue.<br>
 ACM Multimedia Brave New Ideas Track (ACM MM BNI 2026). Selected as a Poster paper.</p>
 
-<p><span class="pub-tag pub-tag--bni">ACM MM BNI <span class="pub-oral">Oral</span></span> <strong>Delta Score Matters! Spatial Adaptive Multi Guidance in Diffusion Models</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2604.26503" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
+<p><span class="pub-tag pub-tag--bni">ACM MM BNI <span class="pub-oral">Oral</span></span> <strong>Delta Score Matters! Spatial Adaptive Multi Guidance in Diffusion Models</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2604.26503" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a> <a class="pub-link pub-link--code" href="https://github.com/Haosen-Li/Manifold-Generation" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><br>
 <u>Haosen Li</u>*, <strong>Wenshuo Chen*</strong>, Lei Wang, Shaofeng Liang, Bowen Tian, Songning Lai, Yutao Yue.<br>
 ACM Multimedia Workshop on Big Neural and Imaging Models (ACM MM BNI 2026). Selected as an <span class="pub-oral">Oral</span> paper.</p>
 
-<p><span class="pub-tag pub-tag--bni">ACM MM BNI</span> <strong>Oracle Noise: Faster Semantic Spherical Alignment for Interpretable Latent Optimization</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2604.23540" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
+<p><span class="pub-tag pub-tag--bni">ACM MM BNI</span> <strong>Oracle Noise: Faster Semantic Spherical Alignment for Interpretable Latent Optimization</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2604.23540" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a> <a class="pub-link pub-link--code" href="https://github.com/Haosen-Li/Manifold-Generation" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><br>
 <u>Haosen Li</u>*, <strong>Wenshuo Chen*†</strong>, Lei Wang, Shaofeng Liang, <u>Haozhe Jia</u>, Yutao Yue†.<br>
 ACM Multimedia Workshop on Big Neural and Imaging Models (ACM MM BNI 2026).</p>
 
@@ -139,7 +139,7 @@ The 33rd ACM International Conference on Multimedia (ACM MM 2025).</p>
 <u>Haozhe Jia</u>*, <strong>Wenshuo Chen*</strong>, Zhihui Huang*, Hongru Xiao, Nanqian Jia, Keming Wu, Songning Lai, Yutao Yue.<br>
 ACM Multimedia Workshop on Big Neural and Imaging Models (ACM MM BNI 2025). Selected as an <span class="pub-oral">Oral</span> paper.</p>
 
-<p><span class="pub-tag pub-tag--bni">ACM MM BNI</span> <strong>Can Audio Language Models Listen Between the Lines? A Study on Metaphorical Reasoning via Unspoken</strong> <a class="pub-link pub-link--code" href="https://github.com/Hongru0306/UNSPOKEN" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><br>
+<p><span class="pub-tag pub-tag--bni">ACM MM BNI</span> <strong>Can Audio Language Models Listen Between the Lines? A Study on Metaphorical Reasoning via Unspoken</strong> <a class="pub-link pub-link--code" href="https://github.com/Hongru0306/UNSPOKEN" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a> <a class="pub-link pub-link--paper" href="https://dl.acm.org/doi/10.1145/3746027.3758173" title="Paper" aria-label="Paper"><i class="fas fa-file-alt" aria-hidden="true"></i></a><br>
 Hongru Xiao, Xiang Li, Duyi Pan, Longfei Zhang, Zhixue Song, Jiale Han, Songning Lai, <strong>Wenshuo Chen</strong>, Jing Tang, Benyou Wang.<br>
 ACM Multimedia Brave New Ideas Track (ACM MM BNI 2025).</p>
 
@@ -151,7 +151,7 @@ The Forty-Second International Conference on Machine Learning (ICML 2025).</p>
 Bowen Tian*, <strong>Wenshuo Chen*</strong>, Zexi Li, Songning Lai, Jiemin Wu, Yutao Yue.<br>
 The 33rd ACM International Conference on Multimedia (ACM MM 2025).</p>
 
-<p><span class="pub-tag pub-tag--acmmm">ACM MM</span> <strong>From Guesswork to Guarantee: Towards Faithful Multimedia Web Forecasting with TimeSieve</strong> <a class="pub-link pub-link--project" href="https://xll0328.github.io/fts" title="Project" aria-label="Project"><i class="fas fa-globe" aria-hidden="true"></i></a> <a class="pub-link pub-link--code" href="https://github.com/xll0328/MM25-FTS" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a><br>
+<p><span class="pub-tag pub-tag--acmmm">ACM MM</span> <strong>From Guesswork to Guarantee: Towards Faithful Multimedia Web Forecasting with TimeSieve</strong> <a class="pub-link pub-link--project" href="https://xll0328.github.io/fts" title="Project" aria-label="Project"><i class="fas fa-globe" aria-hidden="true"></i></a> <a class="pub-link pub-link--code" href="https://github.com/xll0328/MM25-FTS" title="Code" aria-label="Code"><i class="fab fa-github" aria-hidden="true"></i></a> <a class="pub-link pub-link--paper" href="https://dl.acm.org/doi/10.1145/3746027.3754963" title="Paper" aria-label="Paper"><i class="fas fa-file-alt" aria-hidden="true"></i></a><br>
 Songning Lai, Ninghui Feng, Jiechao Gao, Hao Wang, Haochen Sui, Xin Zou, Jiayu Yang, <strong>Wenshuo Chen</strong>, Lijie Hu, Hang Zhao, Xuming Hu, Yutao Yue.<br>
 The 33rd ACM International Conference on Multimedia (ACM MM 2025).</p>
 
