@@ -22,9 +22,6 @@ author_profile: true
 <p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>GeoMerge-OPD: Balanced Skill Integration in Vision-Language-Action Models</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2611.30632" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
 <u>Le Yang</u>*, <u>Haoyang Lyu</u>*, <u>Honglei Jin</u>*, <strong>Wenshuo Chen*‡</strong>, Jiawei Liang, Wenqiang Wang, Yutao Yue†, Xiaochun Cao†.</p>
 
-<p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>Trajectory-Calibrated Merging of Embodied Policies</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2611.25575" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
-<strong>Wenshuo Chen*</strong>, <u>Honglei Jin</u>*‡, <u>Le Yang</u>*, Jianfei Song, Shaofeng Liang, Lei Wang, Junze Zhu, Kailong Wang, Zhengxi Jin, <u>Haozhe Jia</u>, Honglin Chu, Songning Lai, Xiucheng Wang, Yutao Yue†.</p>
-
 <p><span class="pub-tag pub-tag--preprint">Preprint</span> <strong>MemoGen: Can Past Experience Improve Future Text-to-Image Generation?</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2606.03243" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a><br>
 <strong>Wenshuo Chen*</strong>, Kuimou Yu*, Bowen Tian*, Jianfei Song*, Shaofeng Liang, <u>Haozhe Jia</u>, Kan Cheng, <u>Haosen Li</u>, Kaishen Yuan, Lei Wang, Jiemin Wu, Songning Lai, Yutao Yue.</p>
 
@@ -50,6 +47,14 @@ Yang Yang, Zining Zhong, Jindong Li, Jiemin Wu, Kaishen Yuan, <strong>Wenshuo Ch
 ### Conference Papers
 
 <div class="pub-simple-list">
+
+<p><span class="pub-tag pub-tag--iclr">ICLR</span> <strong>Geoshrink: Accelerating Diffusion Transformers with Two Lines of Code</strong> <a class="pub-link pub-link--paper" href="https://openreview.net/forum?id=JPPvmnym2h" title="Paper" aria-label="Paper"><i class="fas fa-file-alt" aria-hidden="true"></i></a><br>
+<u>Haosen Li</u>*, <strong>Wenshuo Chen*‡</strong>, Shaofeng Liang, Lei Wang, Bowen Tian, Yutao Yue.<br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027).</p>
+
+<p><span class="pub-tag pub-tag--iclr">ICLR</span> <strong>Trajectory-Calibrated Merging of Embodied Policies</strong> <a class="pub-link pub-link--arxiv" href="https://arxiv.org/abs/2611.25575" title="ArXiv" aria-label="ArXiv"><i class="ai ai-arxiv" aria-hidden="true"></i></a> <a class="pub-link pub-link--paper" href="https://openreview.net/forum?id=wsSHfjSrMC" title="Paper" aria-label="Paper"><i class="fas fa-file-alt" aria-hidden="true"></i></a><br>
+<strong>Wenshuo Chen*</strong>, <u>Honglei Jin</u>*‡, <u>Le Yang</u>*, Jianfei Song, Shaofeng Liang, Lei Wang, Junze Zhu, Kailong Wang, Zhengxi Jin, <u>Haozhe Jia</u>, Honglin Chu, Songning Lai, Xiucheng Wang, Yutao Yue†.<br>
+The Fifteenth International Conference on Learning Representations (ICLR 2027).</p>
 
 <p><span class="pub-tag">AAAI</span> <strong>MVGG: Metric-Grounded Feed-Forward 3D Gaussian Splatting for Surround-View Driving Scene Reconstruction</strong><br>
 Shang Gao, Haicheng Liao, Runwei Guan, …, <strong>Wenshuo Chen</strong>, et al.<br>
